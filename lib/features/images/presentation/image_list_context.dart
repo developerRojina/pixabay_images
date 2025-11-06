@@ -1,0 +1,1 @@
+enum ImageListContext { home,  search }
